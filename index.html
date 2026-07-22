@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LaunchPad Live | Learn to Code, Launch Your Career</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!--  HEADER / NAVIGATION -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand" href="#home">
+          <i class="bi bi-rocket-takeoff-fill"></i> LaunchPad<span class="accent-text">Live</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-center">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#roadmap">Roadmap</a></li>
+            <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+            <li class="nav-item"><a class="nav-link" href="#signup">Sign Up</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+            <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+              <a class="btn btn-launch btn-sm" href="#signup">Get Started</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!--  HERO SECTION  -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 order-2 order-lg-1">
+            <p class="eyebrow"><i class="bi bi-broadcast"></i> Mission Control for New Developers</p>
+            <h1 class="hero-title">Countdown to your <span class="accent-text">first launch</span> as a developer.</h1>
+            <p class="hero-subtitle">
+              LaunchPad Live is a live, cohort-based coding platform. Every course runs like a mission:
+              a clear roadmap, a fixed launch date, and a crew of mentors making sure nobody gets left behind.
+            </p>
+            <div class="d-flex flex-wrap gap-3 hero-buttons">
+              <a href="#courses" class="btn btn-launch btn-lg">
+                <i class="bi bi-rocket-takeoff"></i> Explore Courses
+              </a>
+              <a href="#roadmap" class="btn btn-outline-launch btn-lg">
+                View Roadmap
+              </a>
+            </div>
+            <div class="hero-stats d-flex flex-wrap gap-4">
+              <div class="stat-block">
+                <span class="stat-number">12k+</span>
+                <span class="stat-label">Graduates</span>
+              </div>
+              <div class="stat-block">
+                <span class="stat-number">40+</span>
+                <span class="stat-label">Live Courses</span>
+              </div>
+              <div class="stat-block">
+                <span class="stat-number">96%</span>
+                <span class="stat-label">Completion Rate</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2">
+            <div class="hero-visual">
+              <div class="hero-panel">
+                <div class="panel-header">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                  <span class="panel-title">mission_status.js</span>
+                </div>
+                <pre class="panel-code"><code><span class="code-key">const</span> mission = {
+  student: <span class="code-str">"you"</span>,
+  status: <span class="code-str">"in_progress"</span>,
+  stage: <span class="code-str">"orbit_insertion"</span>,
+  daysToLaunch: <span class="code-num">7</span>
+};
+
+<span class="code-key">function</span> <span class="code-fn">launch</span>(mission) {
+  <span class="code-key">return</span> <span class="code-str">"career: activated"</span>;
+}</code></pre>
+              </div>
+              <div class="hero-badge-float">
+                <i class="bi bi-check-circle-fill"></i> Course Launched
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  ABOUT SECTION  -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5">
+            <p class="eyebrow"><i class="bi bi-stars"></i> About LaunchPad Live</p>
+            <h2 class="section-title">A launch platform, not just a course catalog.</h2>
+            <p class="section-text">
+              We built LaunchPad Live for people who learn best with real deadlines and real people.
+              Every program is delivered live, in small crews, with mentors who have shipped production code.
+              No pre-recorded silence. No guessing what to build next.
+            </p>
+            <a href="#signup" class="btn btn-launch">Join the Next Crew</a>
+          </div>
+          <div class="col-lg-7">
+            <div class="row g-4">
+              <div class="col-sm-6">
+                <div class="about-card">
+                  <div class="about-icon"><i class="bi bi-people-fill"></i></div>
+                  <h3>Small Crews</h3>
+                  <p>Cohorts capped at 20 students so mentors actually know your name and your code.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="about-card">
+                  <div class="about-icon"><i class="bi bi-broadcast-pin"></i></div>
+                  <h3>Live Sessions</h3>
+                  <p>Real-time lessons, live debugging, and office hours — every single week.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="about-card">
+                  <div class="about-icon"><i class="bi bi-kanban-fill"></i></div>
+                  <h3>Project-Based</h3>
+                  <p>You ship a real project every stage, not just quizzes and checkboxes.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="about-card">
+                  <div class="about-icon"><i class="bi bi-briefcase-fill"></i></div>
+                  <h3>Career Support</h3>
+                  <p>Portfolio reviews, mock interviews, and hiring-partner intros at graduation.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ROADMAP SECTION ===================== -->
+    <section id="roadmap" class="roadmap-section">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="eyebrow justify-content-center"><i class="bi bi-map"></i> Learning Roadmap</p>
+          <h2 class="section-title">Your flight plan, stage by stage.</h2>
+          <p class="section-text mx-auto" style="max-width: 620px;">
+            Every LaunchPad course follows the same mission structure, so you always know what stage you're in
+            and what comes next.
+          </p>
+        </div>
+
+        <div class="roadmap-timeline">
+          <div class="roadmap-step">
+            <div class="roadmap-marker"><i class="bi bi-clipboard-check"></i></div>
+            <div class="roadmap-content">
+              <span class="roadmap-stage">Stage 01</span>
+              <h3>Pre-Flight Check</h3>
+              <p>Set up your dev environment, meet your crew, and confirm the mission goals for the course.</p>
+            </div>
+          </div>
+          <div class="roadmap-step">
+            <div class="roadmap-marker"><i class="bi bi-code-slash"></i></div>
+            <div class="roadmap-content">
+              <span class="roadmap-stage">Stage 02</span>
+              <h3>Core Systems</h3>
+              <p>Learn the fundamentals through live lessons and daily hands-on coding drills.</p>
+            </div>
+          </div>
+          <div class="roadmap-step">
+            <div class="roadmap-marker"><i class="bi bi-tools"></i></div>
+            <div class="roadmap-content">
+              <span class="roadmap-stage">Stage 03</span>
+              <h3>Build Phase</h3>
+              <p>Apply what you learned to a real project, with mentor reviews at every checkpoint.</p>
+            </div>
+          </div>
+          <div class="roadmap-step">
+            <div class="roadmap-marker"><i class="bi bi-rocket-takeoff"></i></div>
+            <div class="roadmap-content">
+              <span class="roadmap-stage">Stage 04</span>
+              <h3>Launch Day</h3>
+              <p>Ship your final project, present it live, and add it straight to your portfolio.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== COURSES SECTION ===================== -->
+    <section id="courses" class="courses-section">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="eyebrow justify-content-center"><i class="bi bi-collection-play"></i> Courses</p>
+          <h2 class="section-title">Pick your mission.</h2>
+          <p class="section-text mx-auto" style="max-width: 620px;">
+            Every course is a live cohort with its own launch date. Browse what's open, upcoming, or already in orbit.
+          </p>
+        </div>
+
+        <!-- Course Slider -->
+        <div class="course-slider-wrap">
+          <button class="slider-btn slider-btn-prev" id="prevBtn" aria-label="Previous course">
+            <i class="bi bi-chevron-left"></i>
+          </button>
+
+          <div class="course-slider" id="courseSlider">
+
+            <div class="course-card">
+              <div class="course-image course-image-1">
+                <i class="bi bi-filetype-html"></i>
+              </div>
+              <div class="course-body">
+                <div class="course-top-row">
+                  <span class="status-badge status-open">Open</span>
+                  <span class="course-date"><i class="bi bi-calendar-event"></i> Aug 3, 2026</span>
+                </div>
+                <h3>Web Foundations</h3>
+                <p>HTML, CSS, and responsive layout basics — build and ship your first real website.</p>
+                <div class="course-actions">
+                  <a href="#signup" class="btn btn-launch btn-sm">Enroll Now</a>
+                  <a href="#" class="btn btn-outline-launch btn-sm">Details</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="course-card">
+              <div class="course-image course-image-2">
+                <i class="bi bi-braces"></i>
+              </div>
+              <div class="course-body">
+                <div class="course-top-row">
+                  <span class="status-badge status-open">Open</span>
+                  <span class="course-date"><i class="bi bi-calendar-event"></i> Aug 17, 2026</span>
+                </div>
+                <h3>JavaScript Essentials</h3>
+                <p>Master core JavaScript: logic, DOM manipulation, and interactive front-end features.</p>
+                <div class="course-actions">
+                  <a href="#signup" class="btn btn-launch btn-sm">Enroll Now</a>
+                  <a href="#" class="btn btn-outline-launch btn-sm">Details</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="course-card">
+              <div class="course-image course-image-3">
+                <i class="bi bi-bootstrap"></i>
+              </div>
+              <div class="course-body">
+                <div class="course-top-row">
+                  <span class="status-badge status-upcoming">Upcoming</span>
+                  <span class="course-date"><i class="bi bi-calendar-event"></i> Sep 10, 2026</span>
+                </div>
+                <h3>Responsive UI with Bootstrap</h3>
+                <p>Design fast, mobile-friendly interfaces using the Bootstrap grid and components.</p>
+                <div class="course-actions">
+                  <a href="#signup" class="btn btn-launch btn-sm">Join Waitlist</a>
+                  <a href="#" class="btn btn-outline-launch btn-sm">Details</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="course-card">
+              <div class="course-image course-image-4">
+                <i class="bi bi-diagram-3"></i>
+              </div>
+              <div class="course-body">
+                <div class="course-top-row">
+                  <span class="status-badge status-upcoming">Upcoming</span>
+                  <span class="course-date"><i class="bi bi-calendar-event"></i> Sep 28, 2026</span>
+                </div>
+                <h3>React Fundamentals</h3>
+                <p>Component-driven UI development, state, and props for modern web apps.</p>
+                <div class="course-actions">
+                  <a href="#signup" class="btn btn-launch btn-sm">Join Waitlist</a>
+                  <a href="#" class="btn btn-outline-launch btn-sm">Details</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="course-card">
+              <div class="course-image course-image-5">
+                <i class="bi bi-server"></i>
+              </div>
+              <div class="course-body">
+                <div class="course-top-row">
+                  <span class="status-badge status-closed">Closed</span>
+                  <span class="course-date"><i class="bi bi-calendar-event"></i> Jul 1, 2026</span>
+                </div>
+                <h3>Node.js Backend Basics</h3>
+                <p>Build servers and simple APIs with Node.js and Express fundamentals.</p>
+                <div class="course-actions">
+                  <a href="#" class="btn btn-launch btn-sm disabled">Enrollment Closed</a>
+                  <a href="#" class="btn btn-outline-launch btn-sm">Details</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="course-card">
+              <div class="course-image course-image-6">
+                <i class="bi bi-database"></i>
+              </div>
+              <div class="course-body">
+                <div class="course-top-row">
+                  <span class="status-badge status-open">Open</span>
+                  <span class="course-date"><i class="bi bi-calendar-event"></i> Aug 24, 2026</span>
+                </div>
+                <h3>Databases with SQL</h3>
+                <p>Learn to design schemas and write queries that power real applications.</p>
+                <div class="course-actions">
+                  <a href="#signup" class="btn btn-launch btn-sm">Enroll Now</a>
+                  <a href="#" class="btn btn-outline-launch btn-sm">Details</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <button class="slider-btn slider-btn-next" id="nextBtn" aria-label="Next course">
+            <i class="bi bi-chevron-right"></i>
+          </button>
+        </div>
+
+        <div class="slider-dots" id="sliderDots"></div>
+      </div>
+    </section>
+
+    <!-- ===================== SIGN UP FORM SECTION ===================== -->
+    <section id="signup" class="signup-section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="signup-panel">
+              <div class="text-center mb-4">
+                <p class="eyebrow justify-content-center"><i class="bi bi-send-fill"></i> Sign Up</p>
+                <h2 class="section-title">Reserve your seat on the next launch.</h2>
+                <p class="section-text">Fill in your details and our crew will reach out with next steps.</p>
+              </div>
+
+              <form id="signupForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="fullName" class="form-label">Full Name</label>
+                    <input type="text" class="form-control" id="fullName" placeholder="Jane Doe" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Email Address</label>
+                    <input type="email" class="form-control" id="email" placeholder="jane@example.com" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="courseSelect" class="form-label">Choose a Course</label>
+                    <select class="form-select" id="courseSelect" required>
+                      <option selected disabled value="">Select a course</option>
+                      <option>Web Foundations</option>
+                      <option>JavaScript Essentials</option>
+                      <option>Responsive UI with Bootstrap</option>
+                      <option>React Fundamentals</option>
+                      <option>Databases with SQL</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="experience" class="form-label">Experience Level</label>
+                    <select class="form-select" id="experience" required>
+                      <option selected disabled value="">Select your level</option>
+                      <option>Beginner</option>
+                      <option>Intermediate</option>
+                      <option>Advanced</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label for="message" class="form-label">Message (optional)</label>
+                    <textarea class="form-control" id="message" rows="3" placeholder="Tell us about your goals..."></textarea>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                      <label class="form-check-label" for="agreeTerms">
+                        I agree to be contacted about this course.
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-12 text-center">
+                    <button type="submit" class="btn btn-launch btn-lg px-5">
+                      <i class="bi bi-rocket-takeoff"></i> Submit
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ SECTION ===================== -->
+    <section id="faq" class="faq-section">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="eyebrow justify-content-center"><i class="bi bi-question-circle"></i> FAQ</p>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+
+            <details class="faq-item">
+              <summary>Do I need coding experience to start?</summary>
+              <p>No. Our Web Foundations and JavaScript Essentials courses are built for complete beginners. Just bring curiosity and a laptop.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Are the classes really live?</summary>
+              <p>Yes. Every session is streamed live with your mentor and crew. Sessions are recorded for review, but the core learning happens live.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>What happens if I miss a launch date?</summary>
+              <p>You can join the waitlist for the next cohort of the same course, or switch to another course that's still open for enrollment.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Do you offer career support after graduation?</summary>
+              <p>Yes. Every course includes portfolio reviews, mock interviews, and introductions to our hiring partners at launch day.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Can I switch courses after signing up?</summary>
+              <p>Yes, as long as the new course hasn't reached its launch date. Just reach out to our support team to switch.</p>
+            </details>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <a class="footer-brand" href="#home">
+            <i class="bi bi-rocket-takeoff-fill"></i> LaunchPad<span class="accent-text">Live</span>
+          </a>
+          <p class="footer-text">
+            A live coding platform helping new developers launch their careers, one cohort at a time.
+          </p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#roadmap">Roadmap</a></li>
+            <li><a href="#courses">Courses</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h4>Courses</h4>
+          <ul class="footer-links">
+            <li><a href="#courses">Web Foundations</a></li>
+            <li><a href="#courses">JavaScript Essentials</a></li>
+            <li><a href="#courses">React Fundamentals</a></li>
+            <li><a href="#courses">Databases with SQL</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li><i class="bi bi-envelope-fill"></i> hello@launchpadlive.dev</li>
+            <li><i class="bi bi-telephone-fill"></i> +1 (555) 012-3456</li>
+            <li><i class="bi bi-geo-alt-fill"></i> Remote &amp; Global Cohorts</li>
+          </ul>
+        </div>
+      </div>
+
+      <hr>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 LaunchPad Live. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/app.js"></script>
+</body>
+
+</html>
